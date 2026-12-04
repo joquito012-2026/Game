@@ -1,39 +1,41 @@
 # Neon Arcade Games
 
-A small collection of Pygame arcade games.
+A collection of Neon arcade games, including a Streamlit browser edition of Neon Block Arena.
 
-## Included games
+## Browser app
 
-- `neon_block_arena.py` — latest version: move, aim with the mouse, shoot enemy blocks, and survive.
+The cloud-hosted app is defined in `app.py`. It uses a keyboard-and-mouse HTML canvas game and does not require Pygame in the browser.
+
+Run locally:
+
+```bash
+uv pip install --python .venv/Scripts/python.exe -r requirements.txt
+streamlit run app.py
+```
+
+## Deploy to Streamlit Community Cloud
+
+1. Push this repository to GitHub.
+2. Open Streamlit Community Cloud and create a new app.
+3. Select the repository and branch.
+4. Set the **Main file path** to `app.py`.
+5. Deploy.
+
+No additional secrets or environment variables are required.
+
+## Desktop Pygame games
+
+- `neon_block_arena.py` — move, aim with the mouse, shoot enemy blocks, and survive.
 - `neon_dodge.py` — dodge incoming neon arrows.
 - `dodge_survival.py` — original simple arrow-dodging game.
 
-## Open in Visual Studio Code
-
-1. Extract the ZIP file.
-2. Open VS Code.
-3. Choose **File → Open Folder...** and select the extracted `neon_arcade_project` folder.
-4. Open the integrated terminal (**Terminal → New Terminal**).
-5. Install dependencies:
-
-   ```bash
-   python -m pip install -r requirements.txt
-   ```
-
-6. Run the latest game:
-
-   ```bash
-   python neon_block_arena.py
-   ```
-
-You can also run either earlier game with:
+Run the desktop version:
 
 ```bash
-python neon_dodge.py
-python dodge_survival.py
+python neon_block_arena.py
 ```
 
-## Controls — Neon Block Arena
+## Controls
 
 - Move: WASD or arrow keys
 - Aim: mouse
@@ -41,4 +43,4 @@ python dodge_survival.py
 - Restart after game over: R
 - Quit: Escape
 
-Requires Python 3.9+ and Pygame.
+Requires Python 3.9+ and Pygame for the desktop editions.
